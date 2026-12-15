@@ -10,9 +10,10 @@ Final-year IT student focused on cybersecurity, with a strong interest in Govern
 
 ## Tech
 
-- HTML5
-- CSS3 (custom properties, grid, flexbox)
-- Vanilla JavaScript
+- HTML5 — structure
+- CSS3 — styling, custom properties, grid & flexbox
+- Vanilla JavaScript — scroll reveal animations
+- All in a single `index.html` file (no build step)
 
 ## Run locally
 
