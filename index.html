@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Your Name — Portfolio</title>
-  <meta name="description" content="Portfolio of Your Name — designer & developer." />
+  <title>Jaivanti MTS — Cybersecurity Portfolio</title>
+  <meta name="description" content="Portfolio of Jaivanti MTS — final-year IT student specializing in cybersecurity, GRC, and vulnerability assessment." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23EF88AD'/></svg>" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -217,6 +217,26 @@
       color: var(--muted);
     }
 
+    /* ============ ACHIEVEMENTS ============ */
+    .achievements-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px; margin-top: 48px;
+    }
+    .achievement {
+      display: flex; align-items: center; gap: 14px;
+      padding: 20px 22px;
+      border: 1px solid var(--line); border-radius: 16px;
+      background: rgba(255, 255, 255, .03);
+      font-size: .95rem;
+      transition: border-color .3s ease, background .3s ease, transform .3s ease;
+    }
+    .achievement:hover {
+      border-color: rgba(239, 136, 173, .35);
+      background: rgba(239, 136, 173, .06);
+      transform: translateY(-2px);
+    }
+    .achievement .mark { color: var(--pink); font-size: .85rem; flex-shrink: 0; }
+
     /* ============ CONTACT ============ */
     .contact {
       display: flex; flex-direction: column;
@@ -293,10 +313,11 @@
 
   <!-- ===== NAV ===== -->
   <header class="nav">
-    <a href="#home" class="brand">Your<span>Name</span></a>
+    <a href="#home" class="brand">Jaivanti<span>MTS</span></a>
     <nav class="nav-links">
       <a href="#about">About</a>
       <a href="#work">Work</a>
+      <a href="#achievements">Wins</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -304,11 +325,12 @@
   <main>
     <!-- ===== HERO ===== -->
     <section id="home" class="hero container">
-      <span class="chip reveal"><span class="dot"></span> Available for freelance</span>
-      <h1 class="reveal">Designing &amp; building<br><em>quietly bold</em> digital things.</h1>
+      <span class="chip reveal"><span class="dot"></span> Open to security roles</span>
+      <h1 class="reveal">Building secure systems &amp;<br><em>trustworthy</em> digital experiences.</h1>
       <p class="lead reveal">
-        I'm Your Name — a designer &amp; developer crafting clean, considered
-        interfaces for the web. Currently based in [City].
+        I'm Jaivanti — a final-year IT student specializing in cybersecurity,
+        Governance Risk &amp; Compliance, and vulnerability assessment.
+        Currently based in Chennai, India.
       </p>
       <div class="cta reveal">
         <a href="#work" class="btn btn-primary">View my work ↗</a>
@@ -323,19 +345,23 @@
         <h2 class="reveal">A little about<br>what I do.</h2>
         <div class="about-text reveal">
           <p>
-            I'm a multidisciplinary designer and developer who cares about the
-            small stuff — spacing, rhythm, and the feeling a page gives you in
-            the first second.
+            I'm a final-year Information Technology student at St. Joseph's
+            College of Engineering, focused on cybersecurity with a strong
+            interest in Governance, Risk &amp; Compliance and vulnerability
+            assessment.
           </p>
           <p>
-            I work with startups and studios to turn rough ideas into polished
-            products, from first sketch to the final line of code. When I'm not
-            designing, I'm usually over-caffeinated and rebuilding my own site.
+            I'm Microsoft SC-900 certified, with additional NPTEL coursework in
+            systems and usable security, and I currently serve as President of
+            the WiCyS Student Chapter on campus. I enjoy turning security
+            theory into working software — from breach-checking web apps to
+            AI-powered IoT platforms — while keeping compliance and secure data
+            handling front and center.
           </p>
           <ul class="facts">
-            <li><span>Experience</span><strong>5+ yrs</strong></li>
-            <li><span>Projects</span><strong>40+</strong></li>
-            <li><span>Based in</span><strong>[City]</strong></li>
+            <li><span>CGPA</span><strong>8.46</strong></li>
+            <li><span>Experience</span><strong>6 mo</strong></li>
+            <li><span>Based in</span><strong>Chennai</strong></li>
           </ul>
         </div>
       </div>
@@ -347,44 +373,58 @@
       <h2 class="reveal">Things I've made.</h2>
 
       <div class="cards">
-        <a href="#" class="card reveal">
+        <a href="https://github.com/jaivantimts" target="_blank" rel="noopener" class="card reveal">
           <div class="card-top"><span>01</span><span class="arrow">↗</span></div>
-          <h3>Project One</h3>
-          <p>A short one-line description of what it is, who it's for, and why it mattered.</p>
-          <div class="tags"><span>Web</span><span>UI Design</span></div>
+          <h3>DearDiode</h3>
+          <p>AI-powered IoT &amp; component management platform with secure handling of credentials and application data.</p>
+          <div class="tags"><span>React</span><span>FastAPI</span><span>Gemini API</span></div>
         </a>
 
-        <a href="#" class="card reveal">
+        <a href="https://github.com/jaivantimts" target="_blank" rel="noopener" class="card reveal">
           <div class="card-top"><span>02</span><span class="arrow">↗</span></div>
-          <h3>Project Two</h3>
-          <p>A short one-line description of what it is, who it's for, and why it mattered.</p>
-          <div class="tags"><span>Branding</span><span>Frontend</span></div>
+          <h3>SecuraScan</h3>
+          <p>Cybersecurity breach checker that flags compromised credentials using breach intelligence APIs.</p>
+          <div class="tags"><span>Node.js</span><span>Express</span><span>REST API</span></div>
         </a>
 
-        <a href="#" class="card reveal">
+        <a href="https://github.com/jaivantimts" target="_blank" rel="noopener" class="card reveal">
           <div class="card-top"><span>03</span><span class="arrow">↗</span></div>
-          <h3>Project Three</h3>
-          <p>A short one-line description of what it is, who it's for, and why it mattered.</p>
-          <div class="tags"><span>Product</span><span>Motion</span></div>
+          <h3>More on GitHub</h3>
+          <p>Explore additional experiments, CTF writeups, and side projects on my GitHub profile.</p>
+          <div class="tags"><span>Open Source</span><span>Learning</span></div>
         </a>
+      </div>
+    </section>
+
+    <!-- ===== ACHIEVEMENTS ===== -->
+    <section id="achievements" class="section container">
+      <p class="label reveal">03 — Certifications &amp; recognition</p>
+      <h2 class="reveal">Credentials &amp; <em>wins.</em></h2>
+
+      <div class="achievements-grid">
+        <div class="achievement reveal"><span class="mark">✦</span> Microsoft SC-900 Certified</div>
+        <div class="achievement reveal"><span class="mark">✦</span> WiCyS 2026 Conference Scholar · Washington, DC</div>
+        <div class="achievement reveal"><span class="mark">✦</span> Winner — Mapathon 2025 · IIT Bombay</div>
+        <div class="achievement reveal"><span class="mark">✦</span> Finalist — Shaastra Techathon '24 · IIT Madras</div>
+        <div class="achievement reveal"><span class="mark">✦</span> Top 6 — $n1ph3rS 1.0 CTF Challenge</div>
+        <div class="achievement reveal"><span class="mark">✦</span> President — WiCyS Student Chapter</div>
       </div>
     </section>
 
     <!-- ===== CONTACT ===== -->
     <section id="contact" class="section container contact">
-      <p class="label reveal">03 — Contact</p>
-      <h2 class="reveal">Let's make something<br><em>good.</em></h2>
-      <a href="mailto:you@example.com" class="mail reveal">you@example.com</a>
+      <p class="label reveal">04 — Contact</p>
+      <h2 class="reveal">Let's make something<br><em>secure.</em></h2>
+      <a href="mailto:jaivantimts12@gmail.com" class="mail reveal">jaivantimts12@gmail.com</a>
       <div class="socials reveal">
-        <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://dribbble.com/yourusername" target="_blank" rel="noopener">Dribbble</a>
+        <a href="https://github.com/jaivantimts" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/jaivanti-mts" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </section>
   </main>
 
   <footer class="footer container">
-    <span>© <span id="year"></span> Your Name</span>
+    <span>© <span id="year"></span> Jaivanti MTS</span>
     <span>Built with care.</span>
   </footer>
 
